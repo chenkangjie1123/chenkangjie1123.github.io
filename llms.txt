@@ -1,10 +1,10 @@
 # Kangjie Chen research projects
 
-> Research project pages on 3D Gaussian splatting, sparse-view novel-view synthesis, and language-aware 3D scene understanding.
+> Research project pages on robot-use agents, 3D Gaussian splatting, sparse-view novel-view synthesis, and language-aware 3D scene understanding.
 
 ## Project pages
 
-- [Instant-RUA](https://chenkangjie1123.github.io/Instant-RUA/): Less Reasoning through Skill and Program Reuse. [arXiv:2612.46283](https://arxiv.org/abs/2612.46283) · [Abstract and evaluation scope](https://chenkangjie1123.github.io/Instant-RUA/paper/index.md) · [BibTeX](https://arxiv.org/bibtex/2612.46283)
+- [Instant-RUA](https://chenkangjie1123.github.io/Instant-RUA/) (Instant RUA, InstantRUA): Less Reasoning through Skill and Program Reuse. [Paper and citation](https://chenkangjie1123.github.io/Instant-RUA/paper/) · [arXiv:2612.46283](https://arxiv.org/abs/2612.46283) · [Abstract and evaluation scope](https://chenkangjie1123.github.io/Instant-RUA/paper/index.md) · [BibTeX](https://arxiv.org/bibtex/2612.46283)
 
 - [H3Remover](https://chenkangjie1123.github.io/H3Remover/): Reinforcing video object removal without paired data; demonstration video and interactive real-world examples. [arXiv:2611.24633](https://arxiv.org/abs/2611.24633)
 
